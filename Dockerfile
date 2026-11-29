@@ -1,7 +1,7 @@
 #syntax=docker/dockerfile:1
 
 # Versions
-FROM dunglas/frankenphp:1.12-php8.4-trixie AS frankenphp_upstream
+FROM dunglas/frankenphp:1.13-php8.4-trixie AS frankenphp_upstream
 
 # Base FrankenPHP image: shared by the web server, all Messenger workers and the scheduler.
 FROM frankenphp_upstream AS frankenphp_base
